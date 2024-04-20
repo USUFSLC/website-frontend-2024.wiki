@@ -1,1 +1,3 @@
-Welcome to the website-2024 wiki!
+Welcome to the wiki for the Club Website, 2024 edition.
+
+See the Spec for more info.
