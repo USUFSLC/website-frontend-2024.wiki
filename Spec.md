@@ -96,6 +96,7 @@ The following services are REQUIRED:
 * The index page, serving as a hub.
 * The calendar, which contains a list of upcoming events.
 * The streaming service, including an interface for both for broadcasters and watchers.
+* The anonymous suggestion box, where users can submit private comments or concerns.
 
 Additionally, the following services are RECOMMENDED:
 
@@ -176,6 +177,17 @@ It SHALL provide adequite instructions on how to initialize a stream
 for those unfamiliar with video streaming architecture.
 
 It MAY additionally indicate whether the stream is online.
+
+### Anonymous Suggestion Box
+
+The Website Comments Box SHALL present the user with a textbox
+into which concerns can be written.
+When submitted, these comments SHALL be posted using
+discord [webhooks](https://discord.com/developers/docs/resources/webhook)
+to a chat in the Discord Server only accessible to club leadership.
+This page MUST NOT send any further identifying information.
+These messages MUST NOT overflow Discord's internal buffer
+of 2000 characters for messages.
 
 ### Announcement Bot
 
